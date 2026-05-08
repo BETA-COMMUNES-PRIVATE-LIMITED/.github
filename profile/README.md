@@ -1,4 +1,5 @@
 # Beta Communes
+<img width="960" height="541" alt="460382074_122178587342194172_7372629190005233201_n" src="https://github.com/user-attachments/assets/d4d3b5d9-e415-4b21-a159-cdf24256bbb1" />
 
 Welcome to Beta Communes, a tech innovation hub where creativity meets community.
 We design and develop cutting-edge websites and software, while empowering the next
